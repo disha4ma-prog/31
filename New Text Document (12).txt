@@ -1,0 +1,29 @@
+<div style="max-width:300px;margin:auto;padding:15px;border:1px solid #ddd;border-radius:10px;background:#fff;text-align:center;font-family:Arial,sans-serif;">
+  
+  <h3 style="margin-top:0;color:#333;">Follow Replay Legends</h3>
+
+  <a href="https://www.facebook.com/YOURPAGE"
+     target="_blank"
+     style="display:block;margin:8px 0;padding:10px;background:#1877F2;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;">
+     📘 Facebook
+  </a>
+
+  <a href="https://www.instagram.com/YOURUSERNAME/"
+     target="_blank"
+     style="display:block;margin:8px 0;padding:10px;background:#E4405F;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;">
+     📷 Instagram
+  </a>
+
+  <a href="https://wa.me/94771234567"
+     target="_blank"
+     style="display:block;margin:8px 0;padding:10px;background:#25D366;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;">
+     💬 WhatsApp
+  </a>
+
+  <a href="/feeds/posts/default"
+     target="_blank"
+     style="display:block;margin:8px 0;padding:10px;background:#FF6600;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;">
+     📡 RSS Feed
+  </a>
+
+</div>
